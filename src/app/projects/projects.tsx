@@ -35,6 +35,7 @@ const project_names = [
   "Portr-Cli",
   "yoruk-api",
   "yoruk-frontend",
+  "osym-wrapped"
 ];
 
 export default function Projects() {
